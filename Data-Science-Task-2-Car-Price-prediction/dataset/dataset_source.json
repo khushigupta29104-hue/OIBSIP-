@@ -1,0 +1,17 @@
+{
+  "name": "CarDekho Used Car Data",
+  "author": "Manish Kumar (Kaggle user: manishkr1754)",
+  "original_data_owner": "CarDekho.com (listings collected from the website)",
+  "kaggle_page": "https://www.kaggle.com/datasets/manishkr1754/cardekho-used-car-data",
+  "github_mirror": "https://github.com/manishkr1754/CarDekho_Used_Car_Price_Prediction",
+  "currency": "INR (Indian Rupees)",
+  "note": "Please check the Kaggle page for the licence/terms of use before redistributing the data. This project uses it for educational purposes.",
+  "source_used": "GitHub raw (primary)",
+  "url_used": "https://raw.githubusercontent.com/manishkr1754/CarDekho_Used_Car_Price_Prediction/main/notebooks/data/cardekho_dataset.csv",
+  "downloaded_at_utc": "2026-12-02T04:45:33+00:00",
+  "sha256": "72481e7f9dbe00166742504d68fa5be466a0f271271c536316e1bf1af96a38b0",
+  "file_size_bytes": 1359890,
+  "rows": 15411,
+  "columns": 14,
+  "is_fallback_source": false
+}
