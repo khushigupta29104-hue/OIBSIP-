@@ -1,0 +1,113 @@
+{
+  "before": {
+    "rows": 200,
+    "columns": 4,
+    "column_names": [
+      "TV",
+      "Radio",
+      "Newspaper",
+      "Sales"
+    ],
+    "dtypes": {
+      "TV": "float64",
+      "Radio": "float64",
+      "Newspaper": "float64",
+      "Sales": "float64"
+    },
+    "missing_values": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "duplicate_rows": 0
+  },
+  "steps": [
+    {
+      "step": "Convert columns to numeric",
+      "values_that_could_not_be_converted": {
+        "TV": 0,
+        "Radio": 0,
+        "Newspaper": 0,
+        "Sales": 0
+      }
+    },
+    {
+      "step": "Handle missing values",
+      "missing_per_column": {
+        "TV": 0,
+        "Radio": 0,
+        "Newspaper": 0,
+        "Sales": 0
+      },
+      "rows_dropped_missing_target": 0,
+      "missing_feature_values_remaining": 0,
+      "strategy": "Rows without a Sales value are dropped. Any missing feature values would be imputed with the TRAINING-set median inside the model pipeline (prevents leakage)."
+    },
+    {
+      "step": "Remove duplicate rows",
+      "duplicates_removed": 0
+    },
+    {
+      "step": "Remove impossible negative values",
+      "rows_removed": 0
+    },
+    {
+      "step": "Outlier analysis (1.5 x IQR rule)",
+      "details": {
+        "TV": {
+          "lower_bound": -142.3,
+          "upper_bound": 435.5,
+          "outlier_count": 0,
+          "outlier_values": []
+        },
+        "Radio": {
+          "lower_bound": -29.85,
+          "upper_bound": 76.35,
+          "outlier_count": 0,
+          "outlier_values": []
+        },
+        "Newspaper": {
+          "lower_bound": -35.775,
+          "upper_bound": 93.625,
+          "outlier_count": 2,
+          "outlier_values": [
+            114.0,
+            100.9
+          ]
+        },
+        "Sales": {
+          "lower_bound": -0.1625,
+          "upper_bound": 27.9375,
+          "outlier_count": 0,
+          "outlier_values": []
+        }
+      },
+      "decision": "Outliers are reported but KEPT: they are plausible real-world values (not data errors), and with only ~200 rows removing them would discard information."
+    }
+  ],
+  "after": {
+    "rows": 200,
+    "columns": 4,
+    "column_names": [
+      "TV",
+      "Radio",
+      "Newspaper",
+      "Sales"
+    ],
+    "dtypes": {
+      "TV": "float64",
+      "Radio": "float64",
+      "Newspaper": "float64",
+      "Sales": "float64"
+    },
+    "missing_values": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "duplicate_rows": 0
+  },
+  "rows_removed_total": 0
+}

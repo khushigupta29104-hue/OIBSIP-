@@ -1,0 +1,32 @@
+{
+  "dataset_name": "Advertising (TV, Radio, Newspaper vs Sales)",
+  "source_name": "ISLR Advertising.csv (GitHub: nguyen-toan/ISLR)",
+  "source_url": "https://raw.githubusercontent.com/nguyen-toan/ISLR/master/dataset/Advertising.csv",
+  "alternative_mirror_urls": [
+    "https://raw.githubusercontent.com/JWarmenhoven/ISLR-python/master/Notebooks/Data/Advertising.csv",
+    "https://raw.githubusercontent.com/justmarkham/scikit-learn-videos/master/data/Advertising.csv",
+    "https://raw.githubusercontent.com/selva86/datasets/master/Advertising.csv"
+  ],
+  "original_reference": "James, G., Witten, D., Hastie, T., Tibshirani, R. 'An Introduction to Statistical Learning'. Data set 'Advertising'. https://www.statlearning.com",
+  "downloaded_at": "2026-12-03T09:34:48",
+  "saved_as": "dataset/advertising.csv",
+  "sha256": "69104adc017e75d7019f61fe66ca2eb4ab014ee6f2a9b39b452943f209352010",
+  "file_size_bytes": 5166,
+  "rows": 200,
+  "columns_in_original_file": [
+    "Unnamed: 0",
+    "TV",
+    "Radio",
+    "Newspaper",
+    "Sales"
+  ],
+  "columns_used": [
+    "TV",
+    "Radio",
+    "Newspaper",
+    "Sales"
+  ],
+  "synthetic_data": false,
+  "units_note": "The original CSV file contains only numbers: it has no unit or currency metadata. Secondary descriptions of this classic 'Advertising' data set (for example tutorials based on the book 'An Introduction to Statistical Learning') describe the advertising budgets and sales as figures in thousands, but the file itself does not define a currency. For that reason this project uses neutral labels such as 'budget units' and 'sales units' and never shows a currency symbol.",
+  "licence_note": "The data accompanies a published textbook and is mirrored publicly on GitHub. Check the original source for terms of reuse."
+}

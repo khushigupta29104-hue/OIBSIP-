@@ -1,0 +1,53 @@
+{
+  "best_model": "Gradient Boosting Regressor",
+  "selection_criterion": "Lowest RMSE on the held-out test set (ties broken by highest R2).",
+  "features": [
+    "TV",
+    "Radio",
+    "Newspaper"
+  ],
+  "target": "Sales",
+  "random_state": 42,
+  "cv_folds": 5,
+  "train_rows": 160,
+  "test_rows": 40,
+  "test_size": 0.2,
+  "data_ranges": {
+    "TV": {
+      "min": 0.7,
+      "max": 296.4,
+      "mean": 147.0425,
+      "median": 149.75
+    },
+    "Radio": {
+      "min": 0.0,
+      "max": 49.6,
+      "mean": 23.264000000000006,
+      "median": 22.9
+    },
+    "Newspaper": {
+      "min": 0.3,
+      "max": 114.0,
+      "mean": 30.553999999999995,
+      "median": 25.75
+    },
+    "Sales": {
+      "min": 1.6,
+      "max": 27.0,
+      "mean": 14.0225,
+      "median": 12.9
+    }
+  },
+  "best_model_params": "{'learning_rate': 0.03, 'max_depth': 3, 'n_estimators': 300, 'subsample': 0.8}",
+  "linear_regression_original_units": {
+    "intercept": 2.9790673381226345,
+    "coefficients": {
+      "TV": 0.044729517468716305,
+      "Radio": 0.18919505423437655,
+      "Newspaper": 0.0027611143413671813
+    }
+  },
+  "trained_at": "2026-12-03T09:35:35",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.14.6"
+}
